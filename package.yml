@@ -1,6 +1,6 @@
 version: 1
 packages:
   - version: commit:902b985e282e963492a2e6ece29e3f3e1d1da61f
-    name: shared
+    name: Shared
     url: https://github.com/petar-staykov/Shared-Library.git
     branch: main
